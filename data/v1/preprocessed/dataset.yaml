@@ -1,0 +1,7 @@
+names:
+- coin
+nc: 1
+path: /home/yigit/Desktop/case_study/AIQ/circle-detection-service/data/v1/preprocessed
+test: test/images
+train: train/images
+val: val/images

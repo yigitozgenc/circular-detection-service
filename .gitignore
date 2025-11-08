@@ -1,0 +1,114 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.venv
+
+# UV
+uv.lock
+
+# IDE
+.vscode/ 
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Storage (uploaded files, generated masks, overlays)
+logs/
+*.log
+
+
+# Model files (large binary files)
+*.pt
+*.engine
+*.trt
+*.plan
+*.pth
+*.h5
+*.pb
+*.tflite
+
+# Training outputs
+runs/
+training/runs/
+training/*.pt
+training/artifacts/
+training/wandb/
+training/trt_cache_*.cache
+training/trt_cache_*.cache.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Linting
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Docker volumes (if any)
+.docker/
+
+# Keep these important files
+!training/train_simple.py
+!training/yolo.py
+!monitoring/**/*.yaml
+!monitoring/**/*.yml
+!monitoring/**/*.json

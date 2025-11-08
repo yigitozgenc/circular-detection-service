@@ -1,0 +1,11 @@
+# Use Triton Server with TensorRT 10.13+ (CUDA 12.8)
+FROM nvcr.io/nvidia/tritonserver:24.12-py3
+
+# Model repository
+COPY model_repository /models
+
+# Ports
+EXPOSE 8000 8001 8002
+
+# Start command
+CMD ["tritonserver","--model-repository=/models","--exit-on-error=false","--strict-model-config=true","--allow-gpu-metrics=true","--http-port=8000","--grpc-port=8001","--metrics-port=8002"]

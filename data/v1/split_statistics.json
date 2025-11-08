@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "train": {
+    "n_images": 152,
+    "n_annotations": 428,
+    "avg_annotations_per_image": 2.8157894736842106,
+    "category_distribution": {
+      "1": 428
+    }
+  },
+  "val": {
+    "n_images": 19,
+    "n_annotations": 55,
+    "avg_annotations_per_image": 2.8947368421052633,
+    "category_distribution": {
+      "1": 55
+    }
+  },
+  "test": {
+    "n_images": 20,
+    "n_annotations": 38,
+    "avg_annotations_per_image": 1.9,
+    "category_distribution": {
+      "1": 38
+    }
+  }
+}

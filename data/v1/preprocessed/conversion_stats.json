@@ -1,0 +1,20 @@
+{
+  "train": {
+    "split": "train",
+    "total": 152,
+    "converted": 152,
+    "skipped": 0
+  },
+  "val": {
+    "split": "val",
+    "total": 19,
+    "converted": 19,
+    "skipped": 0
+  },
+  "test": {
+    "split": "test",
+    "total": 20,
+    "converted": 20,
+    "skipped": 0
+  }
+}

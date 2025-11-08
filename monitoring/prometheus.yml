@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    monitor: 'circular-detector-monitor'
+
+scrape_configs:
+  # Scrape circular-detector API metrics
+  # Prometheus uses host network, so localhost:8000 works for local API
+  - job_name: 'circular-detector-api'
+    static_configs:
+      - targets: ['localhost:8000']  # API running locally
+        labels:
+          service: 'circular-detector-api'
+          environment: 'development'
+          deployment: 'local'
+
